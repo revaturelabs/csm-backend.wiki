@@ -23,6 +23,8 @@ This function will take any query_dict that will filter and return associates th
 ### def read_one_associate_by_query(query_dict)
 '''Takes in an associate query dict and returns one associate matching query'''
 
+This function will take any query_dict that will filter and return an associate that adhere to those specifications. A example would be 
+
 ### def update_associate_swot(query_dict, swot_id)
 '''Takes in a associate query_dict, a swot_id, and appends the swot_id to the matching 
     associate's swot field in the database. If there are no swots in the field (i.e. the field is
