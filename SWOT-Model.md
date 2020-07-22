@@ -2,9 +2,9 @@
 
 ## SWOT
 ### __init__
-'''{datetime created, category, notes}'''
+'''Constructor for SWOT'''
 
-Constructor containing strengths weaknesses, opportunities, threats each as array, notes as a string, and the creation date. Contains these because each piece of the swot.
+Constructor containing strengths, weaknesses, opportunities, threats, each as array, notes as a string, and the creation date. 
 
 ### add_swot_item(self, swot_type, content)
 '''Adding item to swot content'''
