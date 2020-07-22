@@ -25,11 +25,20 @@
 
 
 ## Logging
-* [data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
+* [log.conf](https://github.com/revaturelabs/csm-backend/wiki/logconf)
+* [logger.py](https://github.com/revaturelabs/csm-backend/wiki/logger)
 
 
 ## Router
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
 
 ## Tests
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
+* [](https://github.com/revaturelabs/csm-backend/wiki/)
 
 ## Root
+* [app.py](https://github.com/revaturelabs/csm-backend/wiki/appdotpy)
