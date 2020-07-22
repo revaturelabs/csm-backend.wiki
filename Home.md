@@ -7,6 +7,5 @@ Welcome to the csm-backend wiki!
 * [Associate Model](https://github.com/revaturelabs/csm-backend/wiki/Associate-Model)
 
 ## Swot
-
 * [SWOT Model](https://github.com/revaturelabs/csm-backend/wiki/SWOT-Model)
 * [Swot Database](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
