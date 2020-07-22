@@ -13,4 +13,4 @@
 * [SWOT Database](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
 
 ## Additional
-* [Data.py] (https://github.com/revaturelabs/csm-backend/wiki/)
+* [Data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
