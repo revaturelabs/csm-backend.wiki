@@ -8,6 +8,7 @@ Constructor containing strengths weaknesses, opportunities, threats each as arra
 
 ### add_swot_item(self, swot_type, content)
 '''Adding item to swot content'''
+
 Takes in a swot_type, checks if that key is in the swot dictionary and if so appends the content to the swot.
 
 `.__dict__` is used here instead of .to_dict as the date did not be stringified for parsing. .to_dict would also work here. 
@@ -20,12 +21,14 @@ Gets called in instantiate_db.py.
 ### to_dict(self)
 ''' Return a dict with a stringified date '''
 
-This is here to transform the SWOT to a dictionary when called. It stringifies date for front-end to make it parsible. More front-end friendly.
+This transforms the SWOT to a dictionary when called. It stringifies date for front-end to make it parsible. More front-end friendly.
+Gets called in swot_db in the create_swot method.
 
 ### from_dict(cls, input_swot)
 '''Creates a SWOT instance from a dict'''
 
-Takes in an input_dict and returns a swot object
-This is here to transform the SWOT from a dictionary to an object 
+This transforms the SWOT from a dictionary to an object. 
+
+Gets called in swot_db in the create_swot method.
 
 
