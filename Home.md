@@ -23,4 +23,13 @@
 * [qc_service.py](https://github.com/revaturelabs/csm-backend/wiki/qc_service)
 * [training_service.py](https://github.com/revaturelabs/csm-backend/wiki/training_service)
 
-## Additional
+
+## Logging
+* [data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
+
+
+## Router
+
+## Tests
+
+## Root
