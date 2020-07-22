@@ -16,14 +16,14 @@ Initially, SWOTs were going to be strings sent from the front end instead of the
 
 Gets called in instantiate_db.py.
 
-### to_dict
+### to_dict(self)
 ''' Return a dict with a stringified date '''
 Takes in a swot object and returns a swot_dict
-This is here because 
+This is here to transform the SWOT to a dictionary when called. It stringifies data for front end to make it parsible.
 
-### from_dict
+### from_dict(cls, input_swot)
 '''Creates a SWOT instance from a dict'''
 Takes in an input_dict and returns a swot object
-This is here to 
+This is here to transform the SWOT from a dictionary to an object 
 
 
