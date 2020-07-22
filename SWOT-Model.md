@@ -3,9 +3,11 @@
 ## SWOT
 ### __init__
 '''{datetime created, category, notes}'''
+Constructor containing strengths weaknesses, opportunities, threats, notes, and the creation date. Contains these because ea
 
 ### add_swot_item
 '''Adding item to swot content'''
+
 swot_type refers to strengths, weaknesses
 content = string that is appended to the swot_type
 Takes in a swot_type, checks if swot_type is in self.dict and appends the content to add to the swot.
