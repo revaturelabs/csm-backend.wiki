@@ -18,6 +18,8 @@ This function is used to read all associates from the database.
 ### def read_all_associates_by_query(query_dict)
 '''Takes in a query_dict and returns a list of info based on that query'''
 
+This function will take any query_dict that will filter and return associates that adhere to those specifications. A example would be querying by there IDs.
+
 ### def read_one_associate_by_query(query_dict)
 '''Takes in an associate query dict and returns one associate matching query'''
 
