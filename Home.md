@@ -34,9 +34,9 @@
 
 
 ## Router
-* [batches.py](https://github.com/revaturelabs/csm-backend/wiki/root_batches)
-* [categories.py](https://github.com/revaturelabs/csm-backend/wiki/root_categories)
-* [employees.py](https://github.com/revaturelabs/csm-backend/wiki/root_employees)
+* [batches.py](https://github.com/revaturelabs/csm-backend/wiki/route_batches)
+* [categories.py](https://github.com/revaturelabs/csm-backend/wiki/route_categories)
+* [employees.py](https://github.com/revaturelabs/csm-backend/wiki/route_employees)
 
 ## Tests
 * [test_caliber_processing.py](https://github.com/revaturelabs/csm-backend/wiki/test_caliber_processing)
