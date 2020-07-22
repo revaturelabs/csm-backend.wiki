@@ -19,4 +19,4 @@ Takes in a swot object and returns a swot_dict
 Takes in an input_dict and returns a swot object
 
 
-## Associates
+
