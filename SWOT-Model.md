@@ -7,11 +7,12 @@ Constructor containing strengths weaknesses, opportunities, threats, notes, and 
 
 ### add_swot_item
 '''Adding item to swot content'''
-We put in an add swot to allow 
+Takes in a swot_type, checks if swot_type is in self.dict and appends the content to the swot.
 
-swot_type refers to strengths, weaknesses
+Initially, we thought SWOTs would be strings sent from the front end instead of the arrays that are now being sent it. We ended up using add_swot_item to allow us to instantiate SWOTs in the database as a test. 
+
+swot_item refers to strengths, weaknesses
 content = string that is appended to the swot_type
-Takes in a swot_type, checks if swot_type is in self.dict and appends the content to add to the swot.
 
 ### to_dict
 ''' Return a dict with a stringified date '''
