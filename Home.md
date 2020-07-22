@@ -9,4 +9,4 @@
 
 ## Swot
 * [SWOT Model](https://github.com/revaturelabs/csm-backend/wiki/SWOT-Model)
-* [Swot Database](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
+* [SWOT Database](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
