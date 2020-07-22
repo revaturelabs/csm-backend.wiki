@@ -20,9 +20,7 @@ Gets called in instantiate_db.py.
 ### to_dict(self)
 ''' Return a dict with a stringified date '''
 
-Takes in a swot object and returns a swot_dict.
-
-This is here to transform the SWOT to a dictionary when called. It stringifies date for front-end to make it parsible.
+This is here to transform the SWOT to a dictionary when called. It stringifies date for front-end to make it parsible. More front-end friendly.
 
 ### from_dict(cls, input_swot)
 '''Creates a SWOT instance from a dict'''
