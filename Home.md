@@ -4,6 +4,10 @@
 
 * [Readme](https://github.com/revaturelabs/csm-backend/wiki/Readme)
 
+## Root
+* [app.py](https://github.com/revaturelabs/csm-backend/wiki/appdotpy)
+
+
 ## Data
 * [data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
 * [associates_db.py](https://github.com/revaturelabs/csm-backend/wiki/Associates_db)
@@ -39,6 +43,3 @@
 * [test_db.py](https://github.com/revaturelabs/csm-backend/wiki/tdb)
 * [test_swot.py](https://github.com/revaturelabs/csm-backend/wiki/tswot)
 * [unittest.py](https://github.com/revaturelabs/csm-backend/wiki/unittest)
-
-## Root
-* [app.py](https://github.com/revaturelabs/csm-backend/wiki/appdotpy)
