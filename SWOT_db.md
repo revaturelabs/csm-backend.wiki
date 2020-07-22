@@ -10,7 +10,7 @@ Next, if all the required fields are present, a try except block is entered. In 
 
 ### read_swot_by_id(swot_id)
 ### _get_id()
-'''Retrieves the next id in the database and increments it'''\
+'''Retrieves the next id in the database and increments it'''
 Returns a count to assign as an id when called.
 
 Gets called in the create_swot method in swot_db.py.
