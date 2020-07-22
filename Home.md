@@ -15,4 +15,12 @@
 * [associates.py](https://github.com/revaturelabs/csm-backend/wiki/Associate-Model)
 * [swot.py](https://github.com/revaturelabs/csm-backend/wiki/SWOT-Model)
 
+
+## External
+* [caliber_processing.py](https://github.com/revaturelabs/csm-backend/wiki/caliber_processing)
+* [category_service.py](https://github.com/revaturelabs/csm-backend/wiki/category_service)
+* [evaluation_service.py](https://github.com/revaturelabs/csm-backend/wiki/evaluation_service)
+* [qc_service.py](https://github.com/revaturelabs/csm-backend/wiki/qc_service)
+* [training_service.py](https://github.com/revaturelabs/csm-backend/wiki/training_service)
+
 ## Additional
