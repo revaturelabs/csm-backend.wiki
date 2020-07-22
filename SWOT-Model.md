@@ -14,7 +14,7 @@ swot_type refers to incoming key and if that key is in the swot dict we can add 
 
 Initially, SWOTs were going to be strings sent from the front end instead of the arrays that are now being sent. We ended up using add_swot_item to allow us to instantiate SWOTs in the database as a test. 
 
-
+Gets called in instantiate_db.py.
 
 ### to_dict
 ''' Return a dict with a stringified date '''
