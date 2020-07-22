@@ -1,5 +1,3 @@
-# Models
-
 ## SWOT
 ### __init__
 '''Constructor for SWOT'''
