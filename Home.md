@@ -1,5 +1,4 @@
-# Caliber Staging Model
-### -backend-
+# Caliber Staging Model: backend
 ### Welcome to the csm-backend wiki!
 
 
