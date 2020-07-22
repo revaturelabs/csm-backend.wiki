@@ -3,7 +3,7 @@
 ## Associates
 
 ### _associates = DatabaseConnection().get_associates_collection()
-'''This is used '''
+'''This is used as a singleton object that handles database connection and collection references '''
 
 ### def create_associate(new_associate: Associate)
 
