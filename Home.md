@@ -9,7 +9,7 @@
 
 
 ## Data
-* [data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
+* [data.py](https://github.com/revaturelabs/csm-backend/wiki/datadotpy)
 * [associates_db.py](https://github.com/revaturelabs/csm-backend/wiki/Associates_db)
 * [swot_db.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
 * [instantiate_db.py](https://github.com/revaturelabs/csm-backend/wiki/instantiate_db)
