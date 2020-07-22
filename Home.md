@@ -4,13 +4,13 @@
 
 * [Readme](https://github.com/revaturelabs/csm-backend/wiki/Readme)
 
-## Associate
-* [Associate Model](https://github.com/revaturelabs/csm-backend/wiki/Associate-Model)
+## data
+* [Data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
 * [Associate Database](https://github.com/revaturelabs/csm-backend/wiki/Associates_db)
-
-## Swot
-* [SWOT Model](https://github.com/revaturelabs/csm-backend/wiki/SWOT-Model)
 * [SWOT Database](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
 
+## models
+* [Associate Model](https://github.com/revaturelabs/csm-backend/wiki/Associate-Model)
+* [SWOT Model](https://github.com/revaturelabs/csm-backend/wiki/SWOT-Model)
+
 ## Additional
-* [Data.py](https://github.com/revaturelabs/csm-backend/wiki/Swot_db)
