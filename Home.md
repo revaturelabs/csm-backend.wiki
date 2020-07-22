@@ -6,6 +6,7 @@
 
 ## Associate
 * [Associate Model](https://github.com/revaturelabs/csm-backend/wiki/Associate-Model)
+* [Associate Database](https://github.com/revaturelabs/csm-backend/wiki/Associate_db)
 
 ## Swot
 * [SWOT Model](https://github.com/revaturelabs/csm-backend/wiki/SWOT-Model)
