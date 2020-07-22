@@ -3,6 +3,7 @@
 ## SWOT
 ### __init__
 '''{datetime created, category, notes}'''
+
 Constructor containing strengths weaknesses, opportunities, threats each as array, notes as a string, and the creation date. Contains these because each piece of the swot.
 
 ### add_swot_item(self, swot_type, content)
