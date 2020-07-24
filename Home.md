@@ -3,6 +3,7 @@
 
 
 * [Readme](https://github.com/revaturelabs/csm-backend/wiki/Readme)
+* [Flowchart](https://github.com/revaturelabs/csm-backend/wiki/flowchart)
 
 ## Root
 * [app.py](https://github.com/revaturelabs/csm-backend/wiki/appdotpy)
