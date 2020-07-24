@@ -12,4 +12,4 @@ defines the GET requests sent by the front-end for '/batches'. it queries the da
 Part of allowing swagger to automatically document and used to route the requests for batches
 
 ### def get
-defines the GET requests sent by the front-end for '/batches/<batchID>'. it queries the database before sending the information to processing to process the information. Last it returns all the data back to the front.
+defines the GET requests sent by the front-end for `'/batches/<batchID>'`. it queries the database before sending the information to processing to process the information. Last it returns all the data back to the front.
