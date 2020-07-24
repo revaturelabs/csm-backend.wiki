@@ -8,4 +8,11 @@
 ### _managers = DB.get_managers_collection()
 '''This is used to reference the managers collection and its data being processed within the src.data.data DatabaseConnection enforcing the guidelines of a singleton database connection structure. The function get_managers_collection is held within the DatabaseConnection class in src.data.data'''
 
-### 
+### def manager_login(manager_email)
+'''A function that takes in an email and return the corresponding staging manager if one exists'''
+
+### def get_all_info()
+'''This function gets all info from the managers collection'''
+
+### def get_managers_by_batch(batch_id)
+'''This function gets the manager associated with a batch'''
