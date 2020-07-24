@@ -30,7 +30,7 @@ This function will take any query_dict that will filter and return an associate 
     associate's swot field in the database. If there are no swots in the field (i.e. the field is
     null in the database), it creates an array with the swot_id inside instead.'''
 
-This function will help facilitate the associates swot field in the database even if the associate is not assigned a swot, an empty array will be assigned accordingly.
+This function will help facilitate updating the associates swot field in the database even if the associate is not assigned a swot, an empty array will be assigned accordingly.
 
 ### def assignment_counter()
 '''This will return a list of dicts. The dicts will have an _id field, which will be the 
