@@ -38,7 +38,6 @@ This function will help facilitate updating the associates swot field in the dat
     assigned to.'''
 
 
-
 ### def get_associate_batch_id(query_dict)
 '''Takes in a query dict of the associate's email and returns the batch_id'''
 
