@@ -3,7 +3,7 @@
 ### @api.route('/categories')
 Part of allowing swagger to automatically document and used to route the requests for categories
 
-## @api.doc
+### @api.doc
 Part of allowing swagger to automatically document and used to route the requests for categories
 ### Class CategoryRoute(Resource)
 Part of allowing swagger to automatically document and used to route the requests for categories
