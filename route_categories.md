@@ -1,9 +1,6 @@
 ## Route: Batches.py
-### @api.doc
-This allows swagger to automatically create documentation on the routes.
 
-
-## @api.route('/categories')
+### @api.route('/categories')
 Part of allowing swagger to automatically document and used to route the requests for categories
 
 ## @api.doc
