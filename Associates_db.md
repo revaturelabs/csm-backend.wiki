@@ -18,22 +18,26 @@ This function is used to read all associates from the database.
 ### def read_all_associates_by_query(query_dict)
 '''Takes in a query_dict and returns a list of info based on that query'''
 
-This function will take any query_dict that will filter and return associates that adhere to those specifications. A example would be querying by there IDs.
+This function will take any query_dict that will filter and return associates that adhere to those specifications. A example would be querying by there ID's.
 
 ### def read_one_associate_by_query(query_dict)
 '''Takes in an associate query dict and returns one associate matching query'''
 
-This function will take any query_dict that will filter and return an associate that adhere to those specifications. A example would be 
+This function will take any query_dict that will filter and return an associate that adhere to those specifications. A example would be querying by there ID's. 
 
 ### def update_associate_swot(query_dict, swot_id)
 '''Takes in a associate query_dict, a swot_id, and appends the swot_id to the matching 
     associate's swot field in the database. If there are no swots in the field (i.e. the field is
     null in the database), it creates an array with the swot_id inside instead.'''
 
+This function will help facilitate the associates swot field in the database even if the associate is not assigned a swot, an empty array will be assigned accordingly.
+
 ### def assignment_counter()
 '''This will return a list of dicts. The dicts will have an _id field, which will be the 
     manager id, and then a 'count' field, which will contain the number of associates that they are
     assigned to.'''
+
+
 
 ### def get_associate_batch_id(query_dict)
 '''Takes in a query dict of the associate's email and returns the batch_id'''
