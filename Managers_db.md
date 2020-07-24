@@ -18,3 +18,4 @@ This function will serve on login bases for each manager, this function will tak
 
 ### def get_managers_by_batch(batch_id)
 '''This function gets the manager associated with a batch'''
+This function will take in a batch ID associated with a manager and return the corresponding manager accordingly.
