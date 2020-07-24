@@ -11,6 +11,8 @@
 ### def manager_login(manager_email)
 '''A function that takes in an email and return the corresponding staging manager if one exists'''
 
+This function will serve on login bases for each manager, this function will take a query dict of the managers email and return the individual manager.
+
 ### def get_all_info()
 '''This function gets all info from the managers collection'''
 
