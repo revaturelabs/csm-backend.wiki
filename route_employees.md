@@ -27,3 +27,9 @@ defines the GET requests sent by the front-end for '/employees/user_id'.
 
 ### def post(self, user_id):
 defines the POST Srequests sent by the front-end for /employees/user_id requests
+
+### Class EmployeeIdEvaluationsRoute(Resource)
+Part of allowing swagger to automatically document and used to route the requests for employee/user_id/evaluations requests
+
+### def get(self)
+defines the GET requests sent by the front-end for 'employee/user_id/evaluations'. 
