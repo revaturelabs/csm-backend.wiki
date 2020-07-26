@@ -1,1 +1,1 @@
-![Back-end flowchart](https://github.com/revaturelabs/csm-backend/blob/ettynan/Project_Flow.png)
+![](https://github.com/revaturelabs/csm-backend/blob/ettynan/Project_Flow.png)
