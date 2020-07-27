@@ -18,6 +18,8 @@ Gets called in the EmployeeIdEvaluationRoute get() method of employees.py to get
 '''This function determines which manager to assign batches on depending on the current number of already assigned associates, as well as by location preference.'''
 
 ### get_new_graduates(batch)
+'''associates, end date, batchid'''
+This function takes in a batch object and returns a list of associates in that batch. 
 
 ### get_batch_and_associate_spider_data(associate_email, batch_id)
 
