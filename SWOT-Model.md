@@ -7,14 +7,12 @@ Constructor containing Strengths, Weaknesses, Opportunities, Threats, each as ar
 ### to_dict(self)
 ''' Return a dict with a stringified date '''
 
-This transforms the SWOT to a dictionary when called. It stringifies date for front-end to make it parsible. More front-end friendly.
+This transforms the SWOT to a dictionary when called. It stringifies date for front-end to make it parsible. More front-end friendly.\
 Gets called in swot_db in the create_swot method.
 
 ### from_dict(cls, input_swot)
 '''Creates a SWOT instance from a dict'''
-
-This transforms the SWOT from a dictionary to an object. 
-
+This transforms the SWOT from a dictionary to an object.\
 Gets called in swot_db in the create_swot method.
 
 
