@@ -13,7 +13,7 @@
 
 This function will serve on login bases for each manager, this function will take a query dict of the managers email and return the individual manager.
 
-### read_all_managers()
+### def read_all_managers()
 ''' This function returns all of the managers '''
 
 This function uses the managers.find({}) MongoDB command to return all the managers from the database.
