@@ -1,4 +1,4 @@
-## Route: managers.py
+## Route: Managers.py
 
 ### @api.route('/managers/<str:manager_id>')
 Part of allowing swagger to automatically document and used to route the requests for managers
