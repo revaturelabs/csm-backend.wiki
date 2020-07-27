@@ -14,3 +14,12 @@
 
 ### def get_email(self)
 ''' Returns the email of the associate '''
+
+### def get_batch_id(self)
+''' Returns the batch_id of the associate '''
+
+### def get_end_date(self)
+''' Returns the end date of the associate '''
+
+### def get_swat(self)
+'''Returns the swot associated with the associate'''
