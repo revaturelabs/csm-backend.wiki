@@ -13,6 +13,20 @@
 
 This function will serve on login bases for each manager, this function will take a query dict of the managers email and return the individual manager.
 
+### read_all_managers()
+''' This function returns all of the managers '''
+
+This function uses the managers.find({}) MongoDB command to return all the managers from the database.
+
+### def assignment_counter()
+''' This will return a list of dicts. The dicts will have an _id field, which will be the
+    manager id, and then a 'count' field, which will contain the number of associates that they are
+    assigned to. '''
+
+def update_batches(manager, new_batch):
+'''This will take in a manager and a new batch, updating the manager's array of batches with
+    the new batch id'''
+
 ### def get_all_info()
 '''This function gets all info from the managers collection'''
 
