@@ -2,7 +2,7 @@
 ### __init__
 '''Constructor for SWOT'''
 
-Constructor containing Strengths, Weaknesses, Opportunities, Threats, each as array, Notes as a string, and the creation date. These each start with upper case letters to match Front end styling as they are printed out in the front end. 
+Constructor containing Strengths, Weaknesses, Opportunities, Threats, each as array, Notes as a string, and the creation date. The main swot fields each start with upper case letters to match frontend styling as they are printed out in the frontend. 
 
 ### to_dict(self)
 ''' Return a dict with a stringified date '''
