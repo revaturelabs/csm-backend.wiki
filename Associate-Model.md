@@ -6,5 +6,11 @@
 ### def get_id(self)
 ''' Returns the _id of the associate '''
 
-### def get_id(self)
-''' Returns the _id of the associate '''
+### def get_name(self)
+''' Returns the name of the associate '''
+
+### def get_salesforce_id(self)
+''' get_salesforce_id '''
+
+### def get_email(self)
+''' Returns the email of the associate '''
