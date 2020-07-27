@@ -10,6 +10,11 @@
 
 This function is used to create a new associate and adding them to the database. This function can be used to add any associate from the batch.
 
+### def create_associates_from_scheduler()
+''' Calls the processing function to get a list of associates being promoted '''
+
+This function calls that batch_current function which then in turn grabs all the associates in that batch that have graduated. From their it calls the create_associate function to insert the employees in the database. If the associate cannot be added, a log will display what associate was not able to be processed.
+
 ### def read_all_associates()
 '''Returns all associates'''
 
@@ -31,11 +36,6 @@ This function will take any query dict that will filter and return an associate 
     null in the database), it creates an array with the swot_id inside instead.'''
 
 This function will help facilitate updating the associates swot field in the database even if the associate is not assigned a swot, an empty array will be assigned accordingly.
-
-### def assignment_counter()
-'''This will return a list of dicts. The dicts will have an _id field, which will be the 
-    manager id, and then a 'count' field, which will contain the number of associates that they are
-    assigned to.'''
 
 ### def get_associate_batch_id(query_dict)
 '''Takes in a query dict of the associate's email and returns the batch_id'''
