@@ -2,7 +2,7 @@
 ### __init__
 '''Constructor for SWOT'''
 
-Constructor containing strengths, weaknesses, opportunities, threats, each as array, notes as a string, and the creation date. 
+Constructor containing Strengths, Weaknesses, Opportunities, Threats, each as array, Notes as a string, and the creation date. These each start with upper case letters to match Front end styling as they are printed out in the front end. 
 
 ### add_swot_item(self, swot_type, content)
 '''Adding item to swot content'''
