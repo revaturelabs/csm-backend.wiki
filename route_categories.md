@@ -1,4 +1,4 @@
-## Route: Batches.py
+## Route: Categories.py
 
 ### @api.route('/categories')
 Part of allowing swagger to automatically document and used to route the requests for categories
