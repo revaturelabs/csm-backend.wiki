@@ -1,7 +1,7 @@
 ## '''This module is the driver that calls and processes from caliber'''
 
 ### get_qc_data(associate_id)
-'''This function gets qc data from caliber from a salesforce id.'''
+'''This function gets qc data from caliber from a salesforce id'''
 
 Takes in an associate's salesforce id and returns an array of dictionaries containing skill, score, and content from each note. 
 Each note that has content associated with it is then broken into it's components and assigned to corresponding variables: \
@@ -15,11 +15,11 @@ Most information comes directly from the note, though each skill had to be retri
 Gets called in the EmployeeIdEvaluationRoute get() method of employees.py to get the qc_data for that associate.
 
 ### assignment_weight(this_batch)
-'''This function determines which manager to assign batches on depending on the current number of already assigned associates, as well as by location preference.'''
+'''This function determines which manager to assign batches on depending on the current number of already assigned associates, as well as by location preference'''
 
 ### get_new_graduates(batch)
-'''associates, end date, batchid'''
-This function takes in a batch object and returns a list of associates in that batch. 
+'''Processes current batches in Caliber to return batches updating within the next week'''
+This function takes in a batch object containing the and returns a list of associates in that batch. 
 
 ### get_batch_and_associate_spider_data(associate_email, batch_id)
 
