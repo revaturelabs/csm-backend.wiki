@@ -23,7 +23,7 @@ This function uses the managers.find({}) MongoDB command to return all the manag
     manager id, and then a 'count' field, which will contain the number of associates that they are
     assigned to. '''
 
-def update_batches(manager, new_batch):
+### def update_batches(manager, new_batch):
 '''This will take in a manager and a new batch, updating the manager's array of batches with
     the new batch id'''
 
