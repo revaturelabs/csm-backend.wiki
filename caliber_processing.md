@@ -17,7 +17,7 @@ Gets called in the EmployeeIdEvaluationRoute get() method of employees.py to get
 ### assignment_weight(this_batch)
 '''This function determines which manager to assign batches on depending on the current number of already assigned associates, as well as by location preference'''
 
-This function takes in a batch that just promoted and checks the managers' current assigned batches to determine if a load balance needs to occur. To determine if a load balance is needed, it first gets all the managers and their respective count of associates assigned to them. A sorted list of managers is made based on their total current associate counts and the disparity between the two managers is checked with the least number of associates is checked. If the disparity is greater than or equal to 20%, the batch is automatically assigned to the manager with the least number of associates assigned to them.
+This function takes in a batch that just promoted and checks the managers' current assigned batches to determine if a load balance needs to occur. To determine if a load-balance is needed, it first gets all the managers and their respective count of associates assigned to them. A sorted list of managers is made based on their total current associate counts and the disparity between the two managers is checked with the least number of associates is checked. If the disparity is greater than or equal to 20%, the batch is automatically assigned to the manager with the least number of associates assigned to them.
 
 If no such load balance is needed, the batch is assigned to the manager based on the batch's location. The manager handling the location the newly promoted batch is in gets assigned the associates in that batch. To determine this, the function loops through the managers, checking the locations they handle against the location of the batch. Once a manager is assigned the batch, their manager id is returned.
 
@@ -42,6 +42,7 @@ Gets called in the get() method of the EmployeeIdEvaluationsRoute of employees.p
 ### get_batch_info(batch_id)
 '''Gets high-level batch info from caliber'''
 
+This function takes ina batch_id to find that batch's information and return it. Batch information includes, the trainers, the promotion date, the batch name, the batch skill, and the associates in that batch. A call to training_service.get_batch_by_id is made to get the batch information which is then placed in a dictionary, to_return, that is then returned.
 
 
 Gets called in the each of the classes BatchRoute and BatchIndividualRoute get() methods in batches.py.
