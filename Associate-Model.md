@@ -9,7 +9,7 @@ This method returns the salesforce id of the associate. This is one of the uniqu
 Gets called in create_associates_from_schedule in the associates_db.py file.
 
 ### def set_id(self)
-'''Sets the _id of the associate'''
+'''Sets the _id of the associate'''\
 This sets the MongoDB id for the associate. Calls the _get_id in associates_db.py to set the associate's MongoDB id and then set_id is called in the associates_db.py file in create_associate().
 
 ## The below methods were built with extensivity in mind. The project will most likely get built out further in the future and we wanted to have these ready for use.
