@@ -8,12 +8,14 @@
 ### def create_associate(new_associate: Associate)
 '''Creates a new associate in the database'''
 
-This function is used to create a new associate and adding them to the database. This function can be used to add any associate from the batch.
+This function is used to create a new associate and adding them to the database. This function can be used to add any associate from the batch.\
+Gets called in create_associate_from_scheduler().
 
 ### def create_associates_from_scheduler()
 ''' Calls the processing function to get a list of associates being promoted '''
 
-This function calls that batch_current function which then in turn grabs all the associates in that batch that have graduated. From their it calls the create_associate function to insert the employees in the database. If the associate cannot be added, a log will display what associate was not able to be processed.
+This function calls that batch_current function which then in turn grabs all the associates in that batch that have graduated. From there it calls the create_associate function to insert the employees in the database. If the associate cannot be added, a log will display what associate was not able to be processed.\
+Gets called in app.py in the scheduler.add.job after the scheduler is initialized. The newly promoted batches are pulled on a weekly basis, and the associates are saved into the MongoDB.
 
 ### def read_all_associates()
 '''Returns all associates'''
