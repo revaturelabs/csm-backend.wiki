@@ -1,4 +1,4 @@
-# Entry point of the application
+# This files handles database connection for the program 
 
 # SingletonMeta
 ''' This will enforce the singleton design pattern on the DatabaseConnection class '''\
