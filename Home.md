@@ -30,11 +30,6 @@
 * [training_service.py](https://github.com/revaturelabs/csm-backend/wiki/training_service)
 
 
-## Logging
-* [log.conf](https://github.com/revaturelabs/csm-backend/wiki/logconf)
-* [logger.py](https://github.com/revaturelabs/csm-backend/wiki/logger)
-
-
 ## Router
 * [batches.py](https://github.com/revaturelabs/csm-backend/wiki/route_batches)
 * [categories.py](https://github.com/revaturelabs/csm-backend/wiki/route_categories)
