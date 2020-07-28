@@ -25,6 +25,7 @@ Gets called in get_new_graduates in caliber_processing.py.
 
 ### get_new_graduates(batch)
 '''Processes current batches in Caliber to return batches updating within the next week'''
+
 This function takes in a batch object and returns a list of associate objects in that batch. To do this, this function determines the dates for the next run of promoted batches and checks the end_date of the batch to make sure it is in the 7 day period of the planned pull of associates from caliber. The batch endDate is converted to a string end_date. If that end time is in that 7 day range, trainer names from that batch are appended to a trainer list and attached to each associate object in that batch. 
 
 The manager_id is determined by calling the assignment_weight() function that returned manager_id is used to update the batches that the staging manager has been assigned. After assigning the batch to the corresponding manager based on manager_id, a list of Associate objects is returned. The Associate objects each contain an associate salesforce id, their name, their email, their batch_id, the newly assigned manager_id, the newly assigned trainers, and the newly assigned end_date.
@@ -34,5 +35,13 @@ Gets called in create_associates_from_scheduler in associates_db.py
 ### get_batch_and_associate_spider_data(associate_email, batch_id)
 '''Gets associate spider data from an associate email'''
 
+This function takes in an associate email and batch_id and returns the average batch spider data and the associate's spider data. To do this, it calls methods in evaluation_service and uses json.loads() to parse the returned data for both the batch_spider_data and the associate_spider_data. It then returns both of those variables.
+
+Gets called in the get() method of the EmployeeIdEvaluationsRoute of employees.py.
+
 ### get_batch_info(batch_id)
 '''Gets high-level batch info from caliber'''
+
+
+
+Gets called in the each of the classes BatchRoute and BatchIndividualRoute get() methods in batches.py.
