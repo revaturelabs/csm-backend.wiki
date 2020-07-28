@@ -1,0 +1,1 @@
+## ''' This Module holds the functions that make calls to the qc-note-controller and the qc-category-controller '''
