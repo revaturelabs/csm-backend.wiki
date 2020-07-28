@@ -29,7 +29,7 @@ This sets the MongoDB id for the associate. Calls the _get_id in associates_db.p
 ### def get_end_date(self)
 ''' Returns the end date of the associate '''
 
-### def get_swat(self)
+### def get_swot(self)
 '''Returns the swot associated with the associate'''
 
 ### def get_status(self)
