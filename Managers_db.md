@@ -6,12 +6,15 @@
 '''This is used as a singleton object that handles database connection and collection references'''
 
 ### _managers = DB.get_managers_collection()
-'''This is used to reference the managers collection and its data being processed within the src.data.data DatabaseConnection enforcing the guidelines of a singleton database connection structure. The function get_managers_collection is held within the DatabaseConnection class in src.data.data'''
+This is used to reference the managers collection and its data being processed within the src.data.data DatabaseConnection enforcing the guidelines of a singleton database connection structure. The function get_managers_collection is held within the DatabaseConnection class in src.data.data.
+
+### _associates = DB.get_associates_collection()
+This is used to reference the associates collection in the mongodb and its data being processed within the src.data.data DatabaseConnection enforcing the guidelines of a singleton database connection structure. The function associates is held within the DatabaseConnection class in src.data.data.
 
 ### def manager_login(manager_email)
 '''A function that takes in an email and return the corresponding staging manager if one exists'''
 
-This function will serve on login bases for each manager, this function will take a query dict of the managers email and return the individual manager.
+This function will serve on login basis for each manager, this function will take a query dictionary of the manager's email and return the individual manager.
 
 ### def read_all_managers()
 ''' This function returns all of the managers '''
