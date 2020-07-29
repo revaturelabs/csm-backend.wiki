@@ -21,6 +21,8 @@ This sets up the CORS for the application, allowing requests to be accepted acro
     api.init_app(app, version='0.0', title='Caliber Staging Module Backend',
                  description='The back end for the Caliber Staging Module')
 
+Runs the application and prepares it to receive http requests.
+
 
 ### Import api models for cdocumentation and validation
     #Importing api models for documentation and validation.
@@ -38,6 +40,9 @@ This sets up the CORS for the application, allowing requests to be accepted acro
     api.models[batch_model.name] = batch_model
     api.models[manager_model.name] = manager_model
 
+
+Accesses router/models.py and triggers automatic documentation via swagger.
+
 ### Importing all the api routes.
     ''' Importing all the api routes. '''
     api.add_resource(BatchRoute, '/batches')
@@ -48,3 +53,5 @@ This sets up the CORS for the application, allowing requests to be accepted acro
     api.add_resource(EmployeeIdRoute, '/employees/<string:user_id>')
     api.add_resource(EmployeeIdEvaluationsRoute, '/employees/<string:user_id>/evaluations')
     api.add_resource(ManagerRoute, '/managers/<string:manager_id>')
+
+accesses all files within router/ except for models.py and triggers automatic documentation via swagger.
